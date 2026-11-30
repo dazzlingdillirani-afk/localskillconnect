@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillConnect — Local services, made simple</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span> skill<span>connect</span></a>
+    <nav class="nav-links">
+      <a class="active" href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="text-btn" id="loginBtn">Log in</button>
+      <button class="primary-btn small" id="providerBtn">Become a provider <span>↗</span></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> YOUR NEIGHBORHOOD, YOUR EXPERTS</div>
+        <h1>Find trusted help.<br><span>Right around you.</span></h1>
+        <p class="hero-copy">Book skilled professionals for everyday repairs and home services. Simple, reliable, and close to home.</p>
+        <div class="search-panel">
+          <label class="search-field">
+            <span class="search-icon">⌕</span>
+            <span><small>What do you need?</small><input id="searchInput" type="text" placeholder="TV repair, plumbing, AC..." /></span>
+          </label>
+          <div class="search-divider"></div>
+          <label class="location-field">
+            <span class="pin">⌖</span>
+            <span><small>Your location</small><input id="locationInput" type="text" placeholder="Enter area or city" /></span>
+          </label>
+          <button class="search-btn" id="searchBtn">Find a pro <span>→</span></button>
+        </div>
+        <div class="hero-meta"><div class="avatar-stack"><span>R</span><span>A</span><span>K</span><span>+</span></div><p><strong>2,400+</strong> local professionals <span class="meta-dot">·</span> <strong>4.8/5</strong> average rating</p></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-blob"></div>
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=85" alt="Professional home service technician"></div>
+        <div class="floating-card trusted"><span class="float-icon">✓</span><span><strong>Verified professionals</strong><small>Reliable local experts</small></span></div>
+        <div class="floating-card rating"><span class="star">★</span><span><strong>4.9 / 5.0</strong><small>Customer satisfaction</small></span></div>
+        <div class="decor-dot dot-one"></div><div class="decor-dot dot-two"></div>
+      </div>
+    </section>
+
+    <section class="services-section section" id="services">
+      <div class="section-heading">
+        <div><div class="eyebrow purple">SERVICES FOR EVERYDAY LIFE</div><h2>What can we help<br class="mobile-break"> you with?</h2></div>
+        <a href="#providers" class="view-link">Explore all services <span>→</span></a>
+      </div>
+      <div class="category-grid" id="categoryGrid">
+        <button class="category-card selected" data-category="TV Repair"><span class="category-icon lavender">▣</span><span>TV Repair</span><small>Screen & setup</small></button>
+        <button class="category-card" data-category="AC Repair"><span class="category-icon peach">❄</span><span>AC Repair</span><small>Cooling experts</small></button>
+        <button class="category-card" data-category="Plumbing"><span class="category-icon mint">⌁</span><span>Plumbing</span><small>Leaks & fittings</small></button>
+        <button class="category-card" data-category="Electrical"><span class="category-icon yellow">ϟ</span><span>Electrical</span><small>Safe home wiring</small></button>
+        <button class="category-card" data-category="Cleaning"><span class="category-icon pink">✧</span><span>Home Cleaning</span><small>Fresh & spotless</small></button>
+        <button class="category-card" data-category="Appliance Repair"><span class="category-icon blue">⚙</span><span>Appliance Repair</span><small>Fix it, don't replace</small></button>
+      </div>
+    </section>
+
+    <section class="providers-section section" id="providers">
+      <div class="section-heading provider-heading">
+        <div><div class="eyebrow purple">LOCAL PROFESSIONALS</div><h2>Top-rated near you</h2><p class="section-subtitle">Handpicked experts ready to help with your next fix.</p></div>
+        <div class="filter-wrap"><span>Sort by</span><select id="sortSelect"><option value="recommended">Recommended</option><option value="rating">Top rated</option><option value="price">Lowest price</option></select></div>
+      </div>
+      <div class="provider-grid" id="providerGrid"></div>
+      <div class="center"><button class="outline-btn" id="moreBtn">View more professionals <span>↓</span></button></div>
+    </section>
+
+    <section class="how-section section" id="how">
+      <div class="how-intro"><div class="eyebrow purple">BOOKING MADE EASY</div><h2>Good help is<br><span>just a few clicks away.</span></h2><p>From finding the right expert to getting the job done, we keep every step clear and easy.</p></div>
+      <div class="steps">
+        <div class="step"><div class="step-number">01</div><div class="step-icon">⌕</div><h3>Find your service</h3><p>Choose what you need and discover skilled professionals nearby.</p></div>
+        <div class="step"><div class="step-number">02</div><div class="step-icon">↗</div><h3>Send a request</h3><p>Check prices, choose a time, and send your booking request.</p></div>
+        <div class="step"><div class="step-number">03</div><div class="step-icon">✓</div><h3>Get it done</h3><p>Your pro accepts, completes the service, and you leave a review.</p></div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div><div class="eyebrow light">ARE YOU A SKILLED PROFESSIONAL?</div><h2>Turn your skills into<br>your next opportunity.</h2><p>Meet nearby customers and grow your service business.</p></div>
+      <button class="white-btn" id="ctaProvider">Join as a provider <span>→</span></button>
+      <div class="cta-shape"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark">S</span> skill<span>connect</span></a><p>Connecting local skills with everyday needs.</p><span>© 2026 SkillConnect. Demo frontend.</span></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-icon">✦</div><div class="eyebrow purple">SKILLCONNECT</div>
+      <h2 id="modalTitle">Request a service</h2><p id="modalDesc">Send a request to this local professional.</p>
+      <form id="requestForm">
+        <label>Your name<input required placeholder="Enter your name"></label>
+        <label>Service details<textarea required placeholder="Briefly describe what needs to be fixed"></textarea></label>
+        <label>Preferred date<input required type="date" id="dateInput"></label>
+        <div class="price-summary"><span>Estimated service charge</span><strong id="modalPrice">₹500</strong></div>
+        <button class="primary-btn full" type="submit">Send booking request <span>→</span></button>
+      </form>
+      <p class="fine-print">Demo only. No real booking or payment is processed.</p>
+    </div>
+  </div>
+  <div class="toast" id="toast">Request sent successfully!</div>
+  <script src="script.js"></script>
+</body>
+</html>
